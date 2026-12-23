@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && node scripts/copy-assets.mjs",
     "preview": "astro preview",
     "lint": "eslint src",
     "lint:fix": "eslint src --fix",
@@ -15,9 +15,10 @@
     "test:visual": "playwright test"
   },
   "dependencies": {
+    "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/react": "^6.0.0",
     "@astrojs/sitemap": "^3.7.3",
-    "astro": "^7.4.13",
+    "astro": "^7.5.3",
     "motion": "^12.42.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6"
@@ -29,6 +30,7 @@
     "@types/react-dom": "^19.2.3",
     "@typescript-eslint/eslint-plugin": "^8.62.0",
     "@typescript-eslint/parser": "^8.60.0",
+    "cf": "^1.4.0",
     "eslint": "^9.39.4",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-astro": "^1.7.0",

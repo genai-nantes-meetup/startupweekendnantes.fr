@@ -29,7 +29,7 @@ Astro website.
 
 Astro website.
 
-`startupweekendnantes.fr/` is currently deployed via Vercel (auto-deploys on push to `main`). 
+`startupweekendnantes.fr/` is currently deployed on Cloudflare Workers (auto-deploys on push to `main`).
 
 ## Analytics
 
